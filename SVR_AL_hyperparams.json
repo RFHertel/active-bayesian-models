@@ -1,0 +1,1 @@
+{"kernel": "rbf", "C": 1.0, "epsilon": 0.1, "gamma": "scale", "n_bootstrap": 10}
